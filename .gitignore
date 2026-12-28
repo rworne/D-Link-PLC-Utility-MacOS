@@ -1,0 +1,26 @@
+# Build outputs
+build/
+*.app/
+*.dSYM/
+*.o
+module-cache/
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor / local files
+.vscode/
+.idea/
+*.swp
+*.log
+
+# Never commit vendor installers or firmware images
+*.exe
+*.EXE
+*.bin
+*.ggl
+*.nvm
+*.pib

@@ -1,0 +1,19 @@
+name: Build and Test
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build CLI and SwiftUI App
+        run: make
+      - name: Run Offline Self-Tests
+        run: make test
+      - name: Verify CLI interface listing
+        run: ./build/dlink-plc list-ifaces --json
